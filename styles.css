@@ -62,5 +62,5 @@ html[data-theme="light"] .header{background:rgba(244,248,251,.9)}
 
 /* Home hero: remove the decorative circle, but keep a subtle shadow on the right side. */
 .home{background-image:url("home.jpg");background-size:cover;background-position:center}
-.home::after{content:"";position:absolute;inset:0;background:linear-gradient(270deg,rgba(0,0,0,.42) 0%,rgba(0,0,0,.18) 24%,transparent 52%);pointer-events:none;z-index:1}
+.home::after{content:"";position:absolute;inset:0;background:linear-gradient(270deg,rgba(0,0,0,.62) 0%,rgba(0,0,0,.38) 22%,rgba(0,0,0,.12) 48%,transparent 65%);box-shadow:inset -120px 0 160px rgba(0,0,0,.32);pointer-events:none;z-index:1}
 html[data-theme="light"] .home{background-image:url("home.jpg")}
