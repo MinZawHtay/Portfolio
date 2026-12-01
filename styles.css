@@ -60,6 +60,7 @@ html[data-theme="light"] .header{background:rgba(244,248,251,.9)}
 @media(max-width:600px){html{font-size:56%}section{padding:9rem 6% 6rem}.home{min-height:90vh;padding-top:13rem;padding-bottom:10rem}.home-content h1{font-size:4.8rem}.hero-copy{font-size:1.55rem}.home-sci{left:6%}.project-grid,.github-grid,.skills-row{grid-template-columns:1fr}.skills-content{grid-template-columns:1fr 1fr}.github-summary{align-items:flex-start;flex-direction:column}.input-field{width:100%}.footer{padding:2.5rem 6%;flex-wrap:wrap}.footer-text{order:3;width:100%;text-align:center}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
 
-/* Home hero: keep the original background image; remove circle/ellipse overlays and shadows. */
+/* Home hero: remove the decorative circle, but keep a subtle shadow on the right side. */
 .home{background-image:url("home.jpg");background-size:cover;background-position:center}
+.home::after{content:"";position:absolute;inset:0;background:linear-gradient(270deg,rgba(0,0,0,.42) 0%,rgba(0,0,0,.18) 24%,transparent 52%);pointer-events:none;z-index:1}
 html[data-theme="light"] .home{background-image:url("home.jpg")}
