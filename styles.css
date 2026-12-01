@@ -15,8 +15,8 @@ html[data-theme="light"] .header{background:rgba(244,248,251,.9)}
 .header-actions{display:flex;align-items:center;gap:1rem;order:3}
 .theme-toggle,.menu-toggle{width:4rem;height:4rem;border-radius:50%;display:grid;place-items:center;background:var(--second-bg-color);color:var(--text-color);font-size:2.1rem;cursor:pointer;transition:.2s}
 .theme-toggle:hover,.menu-toggle:hover{color:var(--main-color);transform:translateY(-2px)}.menu-toggle{display:none}
-.home{min-height:100vh;position:relative;display:flex;align-items:center;padding-top:13rem;overflow:hidden;background:radial-gradient(ellipse at 82% 45%,rgba(0,171,240,.13),transparent 42%),var(--bg-color)}
-.home::after{content:"";position:absolute;top:0;right:0;width:48%;height:100%;background:linear-gradient(135deg,rgba(0,171,240,.20),rgba(0,171,240,.035));clip-path:ellipse(82% 100% at 100% 50%);border:0;pointer-events:none;z-index:0}.home::before{content:"";position:absolute;top:0;right:0;width:48%;height:100%;background:linear-gradient(145deg,rgba(0,171,240,.12),transparent 58%);clip-path:ellipse(82% 100% at 100% 50%);pointer-events:none;z-index:0}
+.home{min-height:100vh;position:relative;display:flex;align-items:center;padding-top:13rem;overflow:hidden;background:var(--bg-color)}
+.home::after{content:"";position:absolute;top:0;right:0;width:48%;height:100%;background:var(--second-bg-color);clip-path:ellipse(82% 100% at 100% 50%);border:0;box-shadow:none;filter:none;pointer-events:none;z-index:0}.home::before{display:none;content:none}
 .home-content{max-width:78rem;position:relative;z-index:2}.eyebrow{display:flex;align-items:center;gap:1rem;color:var(--muted-color);font-size:1.35rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:2rem}
 .status-dot{width:.9rem;height:.9rem;border-radius:50%;background:#32c879;box-shadow:0 0 0 .5rem rgba(50,200,121,.12)}
 .home-content h1{font-size:clamp(4.5rem,7vw,7.2rem);font-weight:800;line-height:1.15;letter-spacing:-.055em}.home-content h1 span{color:var(--main-color)}
@@ -62,5 +62,5 @@ html[data-theme="light"] .header{background:rgba(244,248,251,.9)}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
 
 /* Preserve the original hero artwork and navy/cyan visual identity. */
-.home{background-image:linear-gradient(90deg,rgba(8,27,41,.97) 0%,rgba(8,27,41,.88) 48%,rgba(8,27,41,.42) 100%),url("home.jpg");background-size:cover;background-position:center}
-html[data-theme="light"] .home{background-image:linear-gradient(90deg,rgba(244,248,251,.97) 0%,rgba(244,248,251,.88) 48%,rgba(244,248,251,.55) 100%),url("home.jpg")}
+.home{background-image:url("home.jpg");background-size:cover;background-position:center}.home::after{background:var(--second-bg-color)}
+html[data-theme="light"] .home{background-image:url("home.jpg")}.home::after{box-shadow:none;filter:none}
