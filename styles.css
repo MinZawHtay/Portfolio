@@ -64,3 +64,24 @@ html[data-theme="light"] .header{background:rgba(244,248,251,.9)}
 .home{background-image:url("home.jpg");background-size:cover;background-position:center}
 .home::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.62) 0%,rgba(0,0,0,.38) 22%,rgba(0,0,0,.12) 48%,transparent 65%);box-shadow:inset 120px 0 160px rgba(0,0,0,.32);pointer-events:none;z-index:1}
 html[data-theme="light"] .home{background-image:url("home.jpg")}
+
+/* Mobile hero: reuse the existing image and fill the screen without a separate asset. */
+@media (max-width: 600px) {
+  .home {
+    background-image: url("home.jpg");
+    background-size: cover;
+    background-position: center center;
+  }
+  .home::after {
+    background: linear-gradient(
+      180deg,
+      rgba(0, 0, 0, .56) 0%,
+      rgba(0, 0, 0, .48) 52%,
+      rgba(0, 0, 0, .68) 100%
+    );
+    box-shadow: none;
+  }
+  html[data-theme="light"] .home {
+    background-image: url("home.jpg");
+  }
+}
