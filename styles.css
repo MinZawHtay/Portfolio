@@ -65,23 +65,29 @@ html[data-theme="light"] .header{background:rgba(244,248,251,.9)}
 .home::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.62) 0%,rgba(0,0,0,.38) 22%,rgba(0,0,0,.12) 48%,transparent 65%);box-shadow:inset 120px 0 160px rgba(0,0,0,.32);pointer-events:none;z-index:1}
 html[data-theme="light"] .home{background-image:url("home.jpg")}
 
-/* Mobile hero: reuse the existing image and fill the screen without a separate asset. */
+/* Mobile hero: CSS-only tech background (no photo). Desktop keeps home.jpg. */
 @media (max-width: 600px) {
   .home {
-    background-image: url("home.jpg");
+    background-color: #06111f;
+    background-image:
+      radial-gradient(ellipse at 82% 18%, rgba(0, 213, 255, .22) 0%, transparent 38%),
+      radial-gradient(ellipse at 12% 78%, rgba(37, 99, 235, .24) 0%, transparent 42%),
+      linear-gradient(145deg, #071321 0%, #0a1930 48%, #06101d 100%);
     background-size: cover;
-    background-position: center center;
+    background-position: center;
   }
   .home::after {
-    background: linear-gradient(
-      180deg,
-      rgba(0, 0, 0, .56) 0%,
-      rgba(0, 0, 0, .48) 52%,
-      rgba(0, 0, 0, .68) 100%
-    );
+    background:
+      radial-gradient(circle at 82% 22%, transparent 0 2px, rgba(91, 220, 255, .10) 2.5px, transparent 3.5px),
+      linear-gradient(135deg, transparent 35%, rgba(33, 150, 243, .07) 50%, transparent 66%);
+    background-size: 34px 34px, 100% 100%;
     box-shadow: none;
   }
   html[data-theme="light"] .home {
-    background-image: url("home.jpg");
+    background-color: #06111f;
+    background-image:
+      radial-gradient(ellipse at 82% 18%, rgba(0, 213, 255, .22) 0%, transparent 38%),
+      radial-gradient(ellipse at 12% 78%, rgba(37, 99, 235, .24) 0%, transparent 42%),
+      linear-gradient(145deg, #071321 0%, #0a1930 48%, #06101d 100%);
   }
 }
